@@ -1,0 +1,23 @@
+{
+  "login": "readaloush",
+  "name": "READ ALOUSH",
+  "tagline": "AI & embedded software engineer",
+  "subline": "I train vision models and build the hardware they run on.",
+  "location": "Konya, Türkiye",
+  "site": "readaloush.com",
+  "about": [
+    {"repo": "basira", "msg": "Basira: brain MRI tumor model, 96% on a leak-free test", "when": "Dec 2026"},
+    {"repo": "sadr", "msg": "Sadr: chest X-ray audit, pruning + int8 to 42x smaller", "when": "Nov 2026"},
+    {"repo": "nabd", "msg": "Nabd: ECG beats tested on patients the model never saw", "when": "Nov 2026"},
+    {"repo": "sanad", "msg": "Sanad, Bahth, Lawha, Harf: Arabic AI with live demos", "when": "Nov 2026"},
+    {"repo": null, "msg": "start MSc in Computer Engineering, Selçuk University", "when": "2026"},
+    {"repo": null, "msg": "join İmax Elektronik: STM32 firmware, LoRa, fuzzy logic", "when": "Jun 2026"},
+    {"repo": null, "msg": "init: BSc Mechatronics Engineering, Selçuk University", "when": "2022"}
+  ],
+  "stack": [
+    [["Py", "Python"], ["Pt", "PyTorch"], ["Tf", "TensorFlow"], ["Cv", "OpenCV"], ["Yo", "YOLO"], ["Hf", "Hugging Face"], ["Ox", "ONNX"], ["Fa", "FastAPI"], ["Dk", "Docker"]],
+    [["C", "C"], ["C++", "C++"], ["St", "STM32"], ["Rt", "FreeRTOS"], ["Es", "ESP32"], ["Rp", "Raspberry Pi"], ["Lo", "LoRa"], ["Ro", "ROS2"], ["Fl", "Flutter"]]
+  ],
+  "stack_rows": ["ai", "hw"],
+  "live_demos": 7
+}

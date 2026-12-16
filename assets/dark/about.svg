@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="322" viewBox="0 0 900 322" role="img" aria-label="About: git log of projects and milestones">
+<title>About: git log of projects and milestones</title>
+<style>
+  .t{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#ececf1}
+  .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#8a8a95}
+  .f{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#55555e}
+  .a{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#ff3b3f}
+  .b{font-weight:700}
+  .p{opacity:0;animation:pop 14s linear infinite both}
+  .s{opacity:0;animation:slide 14s ease-out infinite both}
+  @keyframes pop{0%{opacity:0}3%{opacity:1}80%{opacity:1}84%{opacity:0}100%{opacity:0}}
+  @keyframes slide{0%{opacity:0;transform:translateX(-8px)}4%{opacity:1;transform:none}80%{opacity:1}84%{opacity:0}100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.p,.s{animation:none;opacity:1}}
+</style>
+<rect x="0.5" y="0.5" width="899" height="321" rx="12" fill="#0a0a0c" stroke="#1d1d22"/>
+<rect x="28.0" y="30.0" width="10.0" height="10.0" rx="1.8" fill="#ff3b3f"/>
+<text x="46" y="40" font-size="14" class="t b">about</text>
+<text x="103" y="40" font-size="12.5" class="m">git log --oneline --graph</text>
+<line x1="46" y1="78" x2="46" y2="282" stroke="#80161c" stroke-width="2" class="p" style="animation-delay:0.2s"/>
+<g class="s" style="animation-delay:0.40s"><rect x="39" y="71" width="14" height="14" rx="3" fill="#0a0a0c" stroke="#ff3b3f" stroke-width="2"/><rect x="43" y="75" width="6" height="6" rx="1" fill="#ff3b3f"/><text x="68" y="82.5" font-size="13"><tspan class="f">954b22a</tspan>  <tspan class="a b">(HEAD -&gt; main) </tspan><tspan class="t">Basira: brain MRI tumor model, 96% on a leak-free test</tspan></text><text x="872" y="82.5" font-size="12" text-anchor="end" class="f">Dec 2026</text></g>
+<g class="s" style="animation-delay:0.68s"><rect x="41" y="107" width="10" height="10" rx="2" fill="#bd1f27"/><text x="68" y="116.5" font-size="13"><tspan class="f">2339158</tspan>  <tspan class="t">Sadr: chest X-ray audit, pruning + int8 to 42x smaller</tspan></text><text x="872" y="116.5" font-size="12" text-anchor="end" class="f">Nov 2026</text></g>
+<g class="s" style="animation-delay:0.96s"><rect x="41" y="141" width="10" height="10" rx="2" fill="#bd1f27"/><text x="68" y="150.5" font-size="13"><tspan class="f">bd90d28</tspan>  <tspan class="t">Nabd: ECG beats tested on patients the model never saw</tspan></text><text x="872" y="150.5" font-size="12" text-anchor="end" class="f">Nov 2026</text></g>
+<g class="s" style="animation-delay:1.24s"><rect x="41" y="175" width="10" height="10" rx="2" fill="#bd1f27"/><text x="68" y="184.5" font-size="13"><tspan class="f">9a5ce02</tspan>  <tspan class="t">Sanad, Bahth, Lawha, Harf: Arabic AI with live demos</tspan></text><text x="872" y="184.5" font-size="12" text-anchor="end" class="f">Nov 2026</text></g>
+<g class="s" style="animation-delay:1.52s"><rect x="41" y="209" width="10" height="10" rx="2" fill="#bd1f27"/><text x="68" y="218.5" font-size="13"><tspan class="f">2083eeb</tspan>  <tspan class="t">start MSc in Computer Engineering, Selçuk University</tspan></text><text x="872" y="218.5" font-size="12" text-anchor="end" class="f">2026</text></g>
+<g class="s" style="animation-delay:1.80s"><rect x="41" y="243" width="10" height="10" rx="2" fill="#bd1f27"/><text x="68" y="252.5" font-size="13"><tspan class="f">6c12901</tspan>  <tspan class="t">join İmax Elektronik: STM32 firmware, LoRa, fuzzy logic</tspan></text><text x="872" y="252.5" font-size="12" text-anchor="end" class="f">Jun 2026</text></g>
+<g class="s" style="animation-delay:2.08s"><rect x="41" y="277" width="10" height="10" rx="2" fill="#bd1f27"/><text x="68" y="286.5" font-size="13"><tspan class="f">a8b10a8</tspan>  <tspan class="t">init: BSc Mechatronics Engineering, Selçuk University</tspan></text><text x="872" y="286.5" font-size="12" text-anchor="end" class="f">2022</text></g>
+</svg>

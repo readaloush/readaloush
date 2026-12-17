@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-16",
-  "total": 323,
-  "repos": 14,
+  "updated": "2026-12-17",
+  "total": 324,
+  "repos": 15,
   "languages": {
     "HTML": 4,
     "JavaScript": 2,
-    "Python": 7,
+    "Python": 8,
     "Jupyter Notebook": 1
   },
   "heads": {
     "storia-backend": "5a1a98b",
-    "portfolio": "404f141",
-    "readaloush": "d4aa001",
+    "portfolio": "b0eee89",
+    "readaloush": "0b9eb39",
     "rosos": "000a58e",
     "harf": "35d33cc",
     "lawha": "c1af296",
@@ -22,7 +22,8 @@
     "sadr": "2339158",
     "ingilizce-defterim": "20f547c",
     "devre-atolyesi": "e2e977e",
-    "b1-tekrar-defteri": "57c2520"
+    "b1-tekrar-defteri": "57c2520",
+    "kod-ve-zeka": "5899dfa"
   },
   "calendar": {
     "2026-05-08": 1,
@@ -56,6 +57,7 @@
     "2026-12-09": 1,
     "2026-12-10": 16,
     "2026-12-11": 12,
-    "2026-12-13": 2
+    "2026-12-13": 2,
+    "2026-12-16": 1
   }
 }
